@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A simple counter app built with HTML, CSS, and JavaScript." />
+  <title>My First Web Project</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <p class="eyebrow">MY FIRST WEB PROJECT</p>
+    <h1>Simple Counter</h1>
+    <p class="description">A tiny interactive app made with plain HTML, CSS, and JavaScript.</p>
+
+    <output id="count" class="count" aria-live="polite">0</output>
+
+    <div class="controls" aria-label="Counter controls">
+      <button id="decrease" class="button button-secondary" type="button" aria-label="Decrease count">−</button>
+      <button id="reset" class="button button-quiet" type="button">Reset</button>
+      <button id="increase" class="button button-primary" type="button" aria-label="Increase count">+</button>
+    </div>
+    <p class="hint">Choose + or − to change the number.</p>
+  </main>
+</body>
+</html>
